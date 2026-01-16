@@ -1,116 +1,100 @@
-# Virtual Event Planner – High-Performance Event Simulation in Python and Rust
+Virtual Event Planner – Simulation Project (Ocena 6)
+Opis problema
 
-## Opis problema
-Planiranje događaja (npr. modna revija, baby shower, večernji party) zahteva koordinaciju više resursa: prostora, gostiju, aktivnosti, dekoracija i vremena.  
-Cilj projekta je razviti **simulator i planer događaja** koji omogućava:
-- optimizaciju rasporeda aktivnosti i prostora  
-- interakciju između različitih entiteta (gosti, aktivnosti, prostorije)  
-- praćenje i vizualizaciju stanja događaja u realnom vremenu  
+Planiranje događaja (npr. modna revija, baby shower, večernji party) zahteva koordinaciju više elemenata: gostiju, aktivnosti, prostora i vremena.
+Cilj ovog projekta je implementacija jednostavne simulacije planiranja događaja koja modeluje interakciju između navedenih entiteta i prati stanje sistema kroz iteracije.
 
-Simulacija se izvršava iterativno i omogućava paralelnu obradu različitih aspekata događaja, što omogućava istraživanje skalabilnosti i performansi.
+Projekat se realizuje kao sekvencijalna simulacija, bez paralelizacije i bez eksperimenata skaliranja, u skladu sa pravilima za izradu projekta za maksimalnu ocenu 6.
 
+Ciljevi projekta
 
+Implementacija simulacije događaja kroz iteracije
 
-## Ciljevi projekta
-- Razvoj **sekvencijalne i paralelne simulacije događaja**  
-- Poređenje **Python i Rust implementacija**  
-- Vizualizacija rasporeda i kretanja gostiju  
-- Analiza performansi i potencijalnog ubrzanja paralelizacijom  
-- Primena principa **agent-based modela** i mikroservisne arhitekture  
+Modelovanje osnovnih entiteta i njihove međusobne interakcije
 
+Generisanje fajlova koji opisuju promene stanja sistema po iteracijama
 
+Primeniti osnovne koncepte simulacije obrađene na vežbama
 
-## Tehnologije
-- **Python 3.x**  
-  - `multiprocessing`  
-  - `numpy` / standardne biblioteke  
-- **Rust**  
-  - `std::thread`  
-  - `Arc`, `Mutex`  
-- Vizualizacija: Rust (`plotters` ili slična biblioteka)  
-- Operativni sistem: Linux  
+Tehnologije
 
+Python 3.x
 
+Standardne Python biblioteke
 
-## Model simulacije
-- **Entiteti:**  
-  - Gosti (svaki sa preferencijama i aktivnostima)  
-  - Aktivnosti / radionice / performansi  
-  - Prostorije / zone događaja  
-- **Iteracije:**  
-  - Svaka iteracija simulacije predstavlja jedan „korak“ u trajanju događaja  
-  - Gosti se kreću između aktivnosti i prostorija prema rasporedu i preferencijama  
-  - Sistem proverava dostupnost prostora i konfliktne situacije (preklapanje, gužve)  
-- **Cilj simulacije:**  
-  - Optimalan raspored aktivnosti  
-  - Zadovoljstvo gostiju  
-  - Ravnomerna raspodela u prostorijama  
+Operativni sistem: Linux
 
-## Implementacija
+(Napomena: Projekat se realizuje isključivo u Python-u, bez paralelne implementacije i bez Rust-a, u skladu sa pravilima za ocenu 6.)
 
-### Python implementacija
+Model simulacije
+Entiteti
 
-#### Sekvencijalna verzija
-- Obrada svih entiteta u jednoj iteraciji  
-- Ažuriranje stanja gostiju i aktivnosti  
-- Snimanje rasporeda i pozicija po iteracijama  
+Gosti
 
-#### Paralelna verzija
-- Podela simulacije po prostorijama / zonama  
-- Svaki proces obrađuje deo prostora i aktivnosti  
-- Sinhronizacija entiteta na granicama zona  
+jedinstveni identifikator
 
-### Rust implementacija
+lista preferiranih aktivnosti
 
-#### Sekvencijalna verzija
-- Logički ekvivalentna Python verziji  
-- Fokus na performanse i bezbedno upravljanje memorijom  
+Aktivnosti
 
-#### Paralelna verzija
-- Paralelizacija korišćenjem niti (`std::thread`)  
-- Deljenje podataka pomoću `Arc<Mutex<>>`  
-- Paralelna obrada entiteta po prostorijama i aktivnostima  
+naziv
 
+maksimalan broj učesnika
 
+Prostorije
 
-## Eksperimenti performansi
-- **Jako skaliranje:** konstantan broj aktivnosti i gostiju, varira broj procesorskih jezgara  
-- **Slabo skaliranje:** broj gostiju i aktivnosti proporcionalno broju jezgara  
-- Za svaku kombinaciju:
-  - višestruka ponavljanja izvršavanja  
-  - srednje vreme izvršavanja  
-  - standardna devijacija  
+naziv
 
+kapacitet
 
+Tok simulacije
 
-## Vizualizacija
-- 2D prikaz rasporeda događaja  
-- Prikaz kretanja gostiju po prostorijama  
-- Vizualizacija zauzetosti prostorija i aktivnosti  
-- Vizualizacija generisana u Rust okruženju na osnovu fajlova sa iteracijama  
+Simulacija se izvršava kroz diskretne iteracije
 
+Svaka iteracija predstavlja jedan vremenski korak događaja
 
+U svakoj iteraciji:
 
-## Mikroservisna arhitektura (opciono)
-- Servisi:  
-  - Guest Management (informacije o gostima i preferencijama)  
-  - Activity Scheduler (upravljanje aktivnostima i rasporedom)  
-  - Venue Manager (prostorije i zauzetost)  
-  - Analytics / Visualization (grafici i vizualizacija)  
-- Komunikacija između servisa preko REST API-ja  
-- Svaki servis može imati sopstvenu bazu podataka  
+gosti se dodeljuju aktivnostima prema preferencijama
+
+proverava se dostupnost prostora i kapacitet
+
+ažurira se stanje sistema
+
+Implementacija
+Sekvencijalna verzija (Python)
+
+Simulacija se izvršava u jednoj niti
+
+Entiteti su predstavljeni korišćenjem klasa ili struktura podataka
+
+U svakoj iteraciji:
+
+ažurira se stanje gostiju i aktivnosti
+
+stanje sistema se snima u fajl
+
+Izlazni podaci
+
+Generiše se najmanje jedan fajl koji sadrži:
+
+broj gostiju po aktivnosti
+
+popunjenost prostorija
+
+stanje sistema po iteracijama
+
+Primer formata izlaza:
+
+Iteration 1:
+Activity A: 5 guests
+Activity B: 3 guests
+
+Iteration 2:
+Activity A: 4 guests
+Activity B: 4 guests
 
 
+Zaključak
 
-## Moguća proširenja
-- Dinamičko prilagođavanje rasporeda u toku događaja  
-- Dodavanje tipova gostiju sa različitim interesovanjima  
-- Integracija sa kalendarima i notifikacijama  
-- Generisanje izveštaja o zadovoljstvu i učinku događaja  
-
-
-
-## Zaključak
-Projekat objedinjuje **paralelno programiranje, agent-based modeliranje, mikroservisnu arhitekturu i vizualizaciju**, pružajući sveobuhvatnu primenu koncepata obrađenih na predmetu.
-
-
+Projekat predstavlja jednostavnu sekvencijalnu simulaciju planiranja događaja koja demonstrira razumevanje osnovnih koncepata simulacije i iterativnog ažuriranja stanja sistema
