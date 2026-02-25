@@ -1,0 +1,988 @@
+{
+  "metadata": {
+    "generated_at": "2026-02-25T01:28:41.967867",
+    "total_iterations": 10
+  },
+  "iterations": [
+    {
+      "iteration": 1,
+      "activities": {
+        "Modna revija": {
+          "guest_count": 8,
+          "max_participants": 10,
+          "guests": [
+            4,
+            20,
+            15,
+            23,
+            1,
+            17,
+            12,
+            10
+          ]
+        },
+        "Foto kutak": {
+          "guest_count": 6,
+          "max_participants": 6,
+          "guests": [
+            2,
+            5,
+            21,
+            30,
+            27,
+            8
+          ]
+        },
+        "Koktel bar": {
+          "guest_count": 5,
+          "max_participants": 8,
+          "guests": [
+            22,
+            19,
+            9,
+            16,
+            11
+          ]
+        },
+        "DJ podijum": {
+          "guest_count": 6,
+          "max_participants": 15,
+          "guests": [
+            13,
+            26,
+            24,
+            18,
+            29,
+            7
+          ]
+        },
+        "Ukrasna radionica": {
+          "guest_count": 5,
+          "max_participants": 5,
+          "guests": [
+            3,
+            25,
+            6,
+            14,
+            28
+          ]
+        }
+      },
+      "rooms": {
+        "Velika sala": {
+          "occupancy": 8,
+          "capacity": 20,
+          "occupancy_percent": 40.0,
+          "activity": "Modna revija"
+        },
+        "Foto studio": {
+          "occupancy": 6,
+          "capacity": 8,
+          "occupancy_percent": 75.0,
+          "activity": "Foto kutak"
+        },
+        "Bar sala": {
+          "occupancy": 5,
+          "capacity": 12,
+          "occupancy_percent": 41.7,
+          "activity": "Koktel bar"
+        },
+        "Dens floor": {
+          "occupancy": 6,
+          "capacity": 25,
+          "occupancy_percent": 24.0,
+          "activity": "DJ podijum"
+        },
+        "Radna soba": {
+          "occupancy": 5,
+          "capacity": 7,
+          "occupancy_percent": 71.4,
+          "activity": "Ukrasna radionica"
+        }
+      },
+      "unassigned_guests": []
+    },
+    {
+      "iteration": 2,
+      "activities": {
+        "Modna revija": {
+          "guest_count": 9,
+          "max_participants": 10,
+          "guests": [
+            17,
+            4,
+            10,
+            20,
+            12,
+            1,
+            23,
+            15,
+            3
+          ]
+        },
+        "Foto kutak": {
+          "guest_count": 6,
+          "max_participants": 6,
+          "guests": [
+            30,
+            21,
+            27,
+            5,
+            8,
+            2
+          ]
+        },
+        "Koktel bar": {
+          "guest_count": 5,
+          "max_participants": 8,
+          "guests": [
+            22,
+            16,
+            19,
+            11,
+            9
+          ]
+        },
+        "DJ podijum": {
+          "guest_count": 5,
+          "max_participants": 15,
+          "guests": [
+            7,
+            24,
+            26,
+            18,
+            13
+          ]
+        },
+        "Ukrasna radionica": {
+          "guest_count": 5,
+          "max_participants": 5,
+          "guests": [
+            25,
+            6,
+            29,
+            28,
+            14
+          ]
+        }
+      },
+      "rooms": {
+        "Velika sala": {
+          "occupancy": 9,
+          "capacity": 20,
+          "occupancy_percent": 45.0,
+          "activity": "Modna revija"
+        },
+        "Foto studio": {
+          "occupancy": 6,
+          "capacity": 8,
+          "occupancy_percent": 75.0,
+          "activity": "Foto kutak"
+        },
+        "Bar sala": {
+          "occupancy": 5,
+          "capacity": 12,
+          "occupancy_percent": 41.7,
+          "activity": "Koktel bar"
+        },
+        "Dens floor": {
+          "occupancy": 5,
+          "capacity": 25,
+          "occupancy_percent": 20.0,
+          "activity": "DJ podijum"
+        },
+        "Radna soba": {
+          "occupancy": 5,
+          "capacity": 7,
+          "occupancy_percent": 71.4,
+          "activity": "Ukrasna radionica"
+        }
+      },
+      "unassigned_guests": []
+    },
+    {
+      "iteration": 3,
+      "activities": {
+        "Modna revija": {
+          "guest_count": 9,
+          "max_participants": 10,
+          "guests": [
+            17,
+            23,
+            10,
+            20,
+            15,
+            1,
+            3,
+            4,
+            12
+          ]
+        },
+        "Foto kutak": {
+          "guest_count": 6,
+          "max_participants": 6,
+          "guests": [
+            30,
+            5,
+            27,
+            8,
+            21,
+            2
+          ]
+        },
+        "Koktel bar": {
+          "guest_count": 5,
+          "max_participants": 8,
+          "guests": [
+            22,
+            16,
+            9,
+            11,
+            19
+          ]
+        },
+        "DJ podijum": {
+          "guest_count": 5,
+          "max_participants": 15,
+          "guests": [
+            18,
+            7,
+            13,
+            24,
+            26
+          ]
+        },
+        "Ukrasna radionica": {
+          "guest_count": 5,
+          "max_participants": 5,
+          "guests": [
+            25,
+            29,
+            6,
+            14,
+            28
+          ]
+        }
+      },
+      "rooms": {
+        "Velika sala": {
+          "occupancy": 9,
+          "capacity": 20,
+          "occupancy_percent": 45.0,
+          "activity": "Modna revija"
+        },
+        "Foto studio": {
+          "occupancy": 6,
+          "capacity": 8,
+          "occupancy_percent": 75.0,
+          "activity": "Foto kutak"
+        },
+        "Bar sala": {
+          "occupancy": 5,
+          "capacity": 12,
+          "occupancy_percent": 41.7,
+          "activity": "Koktel bar"
+        },
+        "Dens floor": {
+          "occupancy": 5,
+          "capacity": 25,
+          "occupancy_percent": 20.0,
+          "activity": "DJ podijum"
+        },
+        "Radna soba": {
+          "occupancy": 5,
+          "capacity": 7,
+          "occupancy_percent": 71.4,
+          "activity": "Ukrasna radionica"
+        }
+      },
+      "unassigned_guests": []
+    },
+    {
+      "iteration": 4,
+      "activities": {
+        "Modna revija": {
+          "guest_count": 8,
+          "max_participants": 10,
+          "guests": [
+            1,
+            23,
+            17,
+            12,
+            10,
+            4,
+            20,
+            15
+          ]
+        },
+        "Foto kutak": {
+          "guest_count": 6,
+          "max_participants": 6,
+          "guests": [
+            21,
+            2,
+            8,
+            27,
+            30,
+            5
+          ]
+        },
+        "Koktel bar": {
+          "guest_count": 6,
+          "max_participants": 8,
+          "guests": [
+            11,
+            9,
+            16,
+            19,
+            22,
+            14
+          ]
+        },
+        "DJ podijum": {
+          "guest_count": 5,
+          "max_participants": 15,
+          "guests": [
+            26,
+            24,
+            7,
+            18,
+            13
+          ]
+        },
+        "Ukrasna radionica": {
+          "guest_count": 5,
+          "max_participants": 5,
+          "guests": [
+            3,
+            29,
+            25,
+            28,
+            6
+          ]
+        }
+      },
+      "rooms": {
+        "Velika sala": {
+          "occupancy": 8,
+          "capacity": 20,
+          "occupancy_percent": 40.0,
+          "activity": "Modna revija"
+        },
+        "Foto studio": {
+          "occupancy": 6,
+          "capacity": 8,
+          "occupancy_percent": 75.0,
+          "activity": "Foto kutak"
+        },
+        "Bar sala": {
+          "occupancy": 6,
+          "capacity": 12,
+          "occupancy_percent": 50.0,
+          "activity": "Koktel bar"
+        },
+        "Dens floor": {
+          "occupancy": 5,
+          "capacity": 25,
+          "occupancy_percent": 20.0,
+          "activity": "DJ podijum"
+        },
+        "Radna soba": {
+          "occupancy": 5,
+          "capacity": 7,
+          "occupancy_percent": 71.4,
+          "activity": "Ukrasna radionica"
+        }
+      },
+      "unassigned_guests": []
+    },
+    {
+      "iteration": 5,
+      "activities": {
+        "Modna revija": {
+          "guest_count": 8,
+          "max_participants": 10,
+          "guests": [
+            15,
+            4,
+            17,
+            12,
+            20,
+            23,
+            1,
+            10
+          ]
+        },
+        "Foto kutak": {
+          "guest_count": 6,
+          "max_participants": 6,
+          "guests": [
+            30,
+            2,
+            21,
+            27,
+            8,
+            5
+          ]
+        },
+        "Koktel bar": {
+          "guest_count": 5,
+          "max_participants": 8,
+          "guests": [
+            22,
+            11,
+            9,
+            16,
+            19
+          ]
+        },
+        "DJ podijum": {
+          "guest_count": 6,
+          "max_participants": 15,
+          "guests": [
+            24,
+            26,
+            13,
+            7,
+            18,
+            29
+          ]
+        },
+        "Ukrasna radionica": {
+          "guest_count": 5,
+          "max_participants": 5,
+          "guests": [
+            14,
+            25,
+            3,
+            28,
+            6
+          ]
+        }
+      },
+      "rooms": {
+        "Velika sala": {
+          "occupancy": 8,
+          "capacity": 20,
+          "occupancy_percent": 40.0,
+          "activity": "Modna revija"
+        },
+        "Foto studio": {
+          "occupancy": 6,
+          "capacity": 8,
+          "occupancy_percent": 75.0,
+          "activity": "Foto kutak"
+        },
+        "Bar sala": {
+          "occupancy": 5,
+          "capacity": 12,
+          "occupancy_percent": 41.7,
+          "activity": "Koktel bar"
+        },
+        "Dens floor": {
+          "occupancy": 6,
+          "capacity": 25,
+          "occupancy_percent": 24.0,
+          "activity": "DJ podijum"
+        },
+        "Radna soba": {
+          "occupancy": 5,
+          "capacity": 7,
+          "occupancy_percent": 71.4,
+          "activity": "Ukrasna radionica"
+        }
+      },
+      "unassigned_guests": []
+    },
+    {
+      "iteration": 6,
+      "activities": {
+        "Modna revija": {
+          "guest_count": 9,
+          "max_participants": 10,
+          "guests": [
+            1,
+            23,
+            15,
+            12,
+            20,
+            10,
+            3,
+            17,
+            4
+          ]
+        },
+        "Foto kutak": {
+          "guest_count": 6,
+          "max_participants": 6,
+          "guests": [
+            30,
+            8,
+            2,
+            21,
+            5,
+            27
+          ]
+        },
+        "Koktel bar": {
+          "guest_count": 5,
+          "max_participants": 8,
+          "guests": [
+            16,
+            22,
+            9,
+            19,
+            11
+          ]
+        },
+        "DJ podijum": {
+          "guest_count": 5,
+          "max_participants": 15,
+          "guests": [
+            24,
+            7,
+            13,
+            26,
+            18
+          ]
+        },
+        "Ukrasna radionica": {
+          "guest_count": 5,
+          "max_participants": 5,
+          "guests": [
+            25,
+            28,
+            6,
+            14,
+            29
+          ]
+        }
+      },
+      "rooms": {
+        "Velika sala": {
+          "occupancy": 9,
+          "capacity": 20,
+          "occupancy_percent": 45.0,
+          "activity": "Modna revija"
+        },
+        "Foto studio": {
+          "occupancy": 6,
+          "capacity": 8,
+          "occupancy_percent": 75.0,
+          "activity": "Foto kutak"
+        },
+        "Bar sala": {
+          "occupancy": 5,
+          "capacity": 12,
+          "occupancy_percent": 41.7,
+          "activity": "Koktel bar"
+        },
+        "Dens floor": {
+          "occupancy": 5,
+          "capacity": 25,
+          "occupancy_percent": 20.0,
+          "activity": "DJ podijum"
+        },
+        "Radna soba": {
+          "occupancy": 5,
+          "capacity": 7,
+          "occupancy_percent": 71.4,
+          "activity": "Ukrasna radionica"
+        }
+      },
+      "unassigned_guests": []
+    },
+    {
+      "iteration": 7,
+      "activities": {
+        "Modna revija": {
+          "guest_count": 8,
+          "max_participants": 10,
+          "guests": [
+            17,
+            23,
+            10,
+            4,
+            12,
+            1,
+            15,
+            20
+          ]
+        },
+        "Foto kutak": {
+          "guest_count": 6,
+          "max_participants": 6,
+          "guests": [
+            2,
+            30,
+            21,
+            8,
+            5,
+            27
+          ]
+        },
+        "Koktel bar": {
+          "guest_count": 6,
+          "max_participants": 8,
+          "guests": [
+            19,
+            16,
+            14,
+            22,
+            9,
+            11
+          ]
+        },
+        "DJ podijum": {
+          "guest_count": 5,
+          "max_participants": 15,
+          "guests": [
+            26,
+            24,
+            13,
+            7,
+            18
+          ]
+        },
+        "Ukrasna radionica": {
+          "guest_count": 5,
+          "max_participants": 5,
+          "guests": [
+            6,
+            29,
+            25,
+            3,
+            28
+          ]
+        }
+      },
+      "rooms": {
+        "Velika sala": {
+          "occupancy": 8,
+          "capacity": 20,
+          "occupancy_percent": 40.0,
+          "activity": "Modna revija"
+        },
+        "Foto studio": {
+          "occupancy": 6,
+          "capacity": 8,
+          "occupancy_percent": 75.0,
+          "activity": "Foto kutak"
+        },
+        "Bar sala": {
+          "occupancy": 6,
+          "capacity": 12,
+          "occupancy_percent": 50.0,
+          "activity": "Koktel bar"
+        },
+        "Dens floor": {
+          "occupancy": 5,
+          "capacity": 25,
+          "occupancy_percent": 20.0,
+          "activity": "DJ podijum"
+        },
+        "Radna soba": {
+          "occupancy": 5,
+          "capacity": 7,
+          "occupancy_percent": 71.4,
+          "activity": "Ukrasna radionica"
+        }
+      },
+      "unassigned_guests": []
+    },
+    {
+      "iteration": 8,
+      "activities": {
+        "Modna revija": {
+          "guest_count": 8,
+          "max_participants": 10,
+          "guests": [
+            10,
+            15,
+            1,
+            23,
+            4,
+            17,
+            12,
+            20
+          ]
+        },
+        "Foto kutak": {
+          "guest_count": 6,
+          "max_participants": 6,
+          "guests": [
+            8,
+            5,
+            21,
+            27,
+            2,
+            30
+          ]
+        },
+        "Koktel bar": {
+          "guest_count": 6,
+          "max_participants": 8,
+          "guests": [
+            9,
+            22,
+            11,
+            28,
+            19,
+            16
+          ]
+        },
+        "DJ podijum": {
+          "guest_count": 5,
+          "max_participants": 15,
+          "guests": [
+            13,
+            7,
+            18,
+            26,
+            24
+          ]
+        },
+        "Ukrasna radionica": {
+          "guest_count": 5,
+          "max_participants": 5,
+          "guests": [
+            3,
+            25,
+            29,
+            6,
+            14
+          ]
+        }
+      },
+      "rooms": {
+        "Velika sala": {
+          "occupancy": 8,
+          "capacity": 20,
+          "occupancy_percent": 40.0,
+          "activity": "Modna revija"
+        },
+        "Foto studio": {
+          "occupancy": 6,
+          "capacity": 8,
+          "occupancy_percent": 75.0,
+          "activity": "Foto kutak"
+        },
+        "Bar sala": {
+          "occupancy": 6,
+          "capacity": 12,
+          "occupancy_percent": 50.0,
+          "activity": "Koktel bar"
+        },
+        "Dens floor": {
+          "occupancy": 5,
+          "capacity": 25,
+          "occupancy_percent": 20.0,
+          "activity": "DJ podijum"
+        },
+        "Radna soba": {
+          "occupancy": 5,
+          "capacity": 7,
+          "occupancy_percent": 71.4,
+          "activity": "Ukrasna radionica"
+        }
+      },
+      "unassigned_guests": []
+    },
+    {
+      "iteration": 9,
+      "activities": {
+        "Modna revija": {
+          "guest_count": 8,
+          "max_participants": 10,
+          "guests": [
+            4,
+            10,
+            1,
+            17,
+            12,
+            23,
+            20,
+            15
+          ]
+        },
+        "Foto kutak": {
+          "guest_count": 6,
+          "max_participants": 6,
+          "guests": [
+            30,
+            5,
+            27,
+            21,
+            8,
+            2
+          ]
+        },
+        "Koktel bar": {
+          "guest_count": 5,
+          "max_participants": 8,
+          "guests": [
+            22,
+            9,
+            11,
+            19,
+            16
+          ]
+        },
+        "DJ podijum": {
+          "guest_count": 6,
+          "max_participants": 15,
+          "guests": [
+            18,
+            26,
+            7,
+            13,
+            6,
+            24
+          ]
+        },
+        "Ukrasna radionica": {
+          "guest_count": 5,
+          "max_participants": 5,
+          "guests": [
+            28,
+            25,
+            29,
+            14,
+            3
+          ]
+        }
+      },
+      "rooms": {
+        "Velika sala": {
+          "occupancy": 8,
+          "capacity": 20,
+          "occupancy_percent": 40.0,
+          "activity": "Modna revija"
+        },
+        "Foto studio": {
+          "occupancy": 6,
+          "capacity": 8,
+          "occupancy_percent": 75.0,
+          "activity": "Foto kutak"
+        },
+        "Bar sala": {
+          "occupancy": 5,
+          "capacity": 12,
+          "occupancy_percent": 41.7,
+          "activity": "Koktel bar"
+        },
+        "Dens floor": {
+          "occupancy": 6,
+          "capacity": 25,
+          "occupancy_percent": 24.0,
+          "activity": "DJ podijum"
+        },
+        "Radna soba": {
+          "occupancy": 5,
+          "capacity": 7,
+          "occupancy_percent": 71.4,
+          "activity": "Ukrasna radionica"
+        }
+      },
+      "unassigned_guests": []
+    },
+    {
+      "iteration": 10,
+      "activities": {
+        "Modna revija": {
+          "guest_count": 8,
+          "max_participants": 10,
+          "guests": [
+            1,
+            4,
+            23,
+            12,
+            17,
+            20,
+            10,
+            15
+          ]
+        },
+        "Foto kutak": {
+          "guest_count": 6,
+          "max_participants": 6,
+          "guests": [
+            5,
+            30,
+            2,
+            21,
+            27,
+            8
+          ]
+        },
+        "Koktel bar": {
+          "guest_count": 6,
+          "max_participants": 8,
+          "guests": [
+            19,
+            28,
+            16,
+            9,
+            22,
+            11
+          ]
+        },
+        "DJ podijum": {
+          "guest_count": 5,
+          "max_participants": 15,
+          "guests": [
+            18,
+            24,
+            26,
+            13,
+            7
+          ]
+        },
+        "Ukrasna radionica": {
+          "guest_count": 5,
+          "max_participants": 5,
+          "guests": [
+            3,
+            25,
+            14,
+            6,
+            29
+          ]
+        }
+      },
+      "rooms": {
+        "Velika sala": {
+          "occupancy": 8,
+          "capacity": 20,
+          "occupancy_percent": 40.0,
+          "activity": "Modna revija"
+        },
+        "Foto studio": {
+          "occupancy": 6,
+          "capacity": 8,
+          "occupancy_percent": 75.0,
+          "activity": "Foto kutak"
+        },
+        "Bar sala": {
+          "occupancy": 6,
+          "capacity": 12,
+          "occupancy_percent": 50.0,
+          "activity": "Koktel bar"
+        },
+        "Dens floor": {
+          "occupancy": 5,
+          "capacity": 25,
+          "occupancy_percent": 20.0,
+          "activity": "DJ podijum"
+        },
+        "Radna soba": {
+          "occupancy": 5,
+          "capacity": 7,
+          "occupancy_percent": 71.4,
+          "activity": "Ukrasna radionica"
+        }
+      },
+      "unassigned_guests": []
+    }
+  ]
+}
