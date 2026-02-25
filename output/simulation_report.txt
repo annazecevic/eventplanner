@@ -1,0 +1,108 @@
+============================================================
+   VIRTUAL EVENT PLANNER - IZVEŠTAJ SIMULACIJE
+   Generisano: 2026-02-25 01:28:41
+============================================================
+
+Iteration 1: Modna revija: 8 guests | Foto kutak: 6 guests | Koktel bar: 5 guests | DJ podijum: 6 guests | Ukrasna radionica: 5 guests
+  Prostorije:
+    Velika sala [Modna revija]: 8/20 (40.0%) [████████░░░░░░░░░░░░]
+    Foto studio [Foto kutak]: 6/8 (75.0%) [███████████████░░░░░]
+    Bar sala [Koktel bar]: 5/12 (41.7%) [████████░░░░░░░░░░░░]
+    Dens floor [DJ podijum]: 6/25 (24.0%) [████░░░░░░░░░░░░░░░░]
+    Radna soba [Ukrasna radionica]: 5/7 (71.4%) [██████████████░░░░░░]
+
+Iteration 2: Modna revija: 9 guests | Foto kutak: 6 guests | Koktel bar: 5 guests | DJ podijum: 5 guests | Ukrasna radionica: 5 guests
+  Prostorije:
+    Velika sala [Modna revija]: 9/20 (45.0%) [█████████░░░░░░░░░░░]
+    Foto studio [Foto kutak]: 6/8 (75.0%) [███████████████░░░░░]
+    Bar sala [Koktel bar]: 5/12 (41.7%) [████████░░░░░░░░░░░░]
+    Dens floor [DJ podijum]: 5/25 (20.0%) [████░░░░░░░░░░░░░░░░]
+    Radna soba [Ukrasna radionica]: 5/7 (71.4%) [██████████████░░░░░░]
+
+Iteration 3: Modna revija: 9 guests | Foto kutak: 6 guests | Koktel bar: 5 guests | DJ podijum: 5 guests | Ukrasna radionica: 5 guests
+  Prostorije:
+    Velika sala [Modna revija]: 9/20 (45.0%) [█████████░░░░░░░░░░░]
+    Foto studio [Foto kutak]: 6/8 (75.0%) [███████████████░░░░░]
+    Bar sala [Koktel bar]: 5/12 (41.7%) [████████░░░░░░░░░░░░]
+    Dens floor [DJ podijum]: 5/25 (20.0%) [████░░░░░░░░░░░░░░░░]
+    Radna soba [Ukrasna radionica]: 5/7 (71.4%) [██████████████░░░░░░]
+
+Iteration 4: Modna revija: 8 guests | Foto kutak: 6 guests | Koktel bar: 6 guests | DJ podijum: 5 guests | Ukrasna radionica: 5 guests
+  Prostorije:
+    Velika sala [Modna revija]: 8/20 (40.0%) [████████░░░░░░░░░░░░]
+    Foto studio [Foto kutak]: 6/8 (75.0%) [███████████████░░░░░]
+    Bar sala [Koktel bar]: 6/12 (50.0%) [██████████░░░░░░░░░░]
+    Dens floor [DJ podijum]: 5/25 (20.0%) [████░░░░░░░░░░░░░░░░]
+    Radna soba [Ukrasna radionica]: 5/7 (71.4%) [██████████████░░░░░░]
+
+Iteration 5: Modna revija: 8 guests | Foto kutak: 6 guests | Koktel bar: 5 guests | DJ podijum: 6 guests | Ukrasna radionica: 5 guests
+  Prostorije:
+    Velika sala [Modna revija]: 8/20 (40.0%) [████████░░░░░░░░░░░░]
+    Foto studio [Foto kutak]: 6/8 (75.0%) [███████████████░░░░░]
+    Bar sala [Koktel bar]: 5/12 (41.7%) [████████░░░░░░░░░░░░]
+    Dens floor [DJ podijum]: 6/25 (24.0%) [████░░░░░░░░░░░░░░░░]
+    Radna soba [Ukrasna radionica]: 5/7 (71.4%) [██████████████░░░░░░]
+
+Iteration 6: Modna revija: 9 guests | Foto kutak: 6 guests | Koktel bar: 5 guests | DJ podijum: 5 guests | Ukrasna radionica: 5 guests
+  Prostorije:
+    Velika sala [Modna revija]: 9/20 (45.0%) [█████████░░░░░░░░░░░]
+    Foto studio [Foto kutak]: 6/8 (75.0%) [███████████████░░░░░]
+    Bar sala [Koktel bar]: 5/12 (41.7%) [████████░░░░░░░░░░░░]
+    Dens floor [DJ podijum]: 5/25 (20.0%) [████░░░░░░░░░░░░░░░░]
+    Radna soba [Ukrasna radionica]: 5/7 (71.4%) [██████████████░░░░░░]
+
+Iteration 7: Modna revija: 8 guests | Foto kutak: 6 guests | Koktel bar: 6 guests | DJ podijum: 5 guests | Ukrasna radionica: 5 guests
+  Prostorije:
+    Velika sala [Modna revija]: 8/20 (40.0%) [████████░░░░░░░░░░░░]
+    Foto studio [Foto kutak]: 6/8 (75.0%) [███████████████░░░░░]
+    Bar sala [Koktel bar]: 6/12 (50.0%) [██████████░░░░░░░░░░]
+    Dens floor [DJ podijum]: 5/25 (20.0%) [████░░░░░░░░░░░░░░░░]
+    Radna soba [Ukrasna radionica]: 5/7 (71.4%) [██████████████░░░░░░]
+
+Iteration 8: Modna revija: 8 guests | Foto kutak: 6 guests | Koktel bar: 6 guests | DJ podijum: 5 guests | Ukrasna radionica: 5 guests
+  Prostorije:
+    Velika sala [Modna revija]: 8/20 (40.0%) [████████░░░░░░░░░░░░]
+    Foto studio [Foto kutak]: 6/8 (75.0%) [███████████████░░░░░]
+    Bar sala [Koktel bar]: 6/12 (50.0%) [██████████░░░░░░░░░░]
+    Dens floor [DJ podijum]: 5/25 (20.0%) [████░░░░░░░░░░░░░░░░]
+    Radna soba [Ukrasna radionica]: 5/7 (71.4%) [██████████████░░░░░░]
+
+Iteration 9: Modna revija: 8 guests | Foto kutak: 6 guests | Koktel bar: 5 guests | DJ podijum: 6 guests | Ukrasna radionica: 5 guests
+  Prostorije:
+    Velika sala [Modna revija]: 8/20 (40.0%) [████████░░░░░░░░░░░░]
+    Foto studio [Foto kutak]: 6/8 (75.0%) [███████████████░░░░░]
+    Bar sala [Koktel bar]: 5/12 (41.7%) [████████░░░░░░░░░░░░]
+    Dens floor [DJ podijum]: 6/25 (24.0%) [████░░░░░░░░░░░░░░░░]
+    Radna soba [Ukrasna radionica]: 5/7 (71.4%) [██████████████░░░░░░]
+
+Iteration 10: Modna revija: 8 guests | Foto kutak: 6 guests | Koktel bar: 6 guests | DJ podijum: 5 guests | Ukrasna radionica: 5 guests
+  Prostorije:
+    Velika sala [Modna revija]: 8/20 (40.0%) [████████░░░░░░░░░░░░]
+    Foto studio [Foto kutak]: 6/8 (75.0%) [███████████████░░░░░]
+    Bar sala [Koktel bar]: 6/12 (50.0%) [██████████░░░░░░░░░░]
+    Dens floor [DJ podijum]: 5/25 (20.0%) [████░░░░░░░░░░░░░░░░]
+    Radna soba [Ukrasna radionica]: 5/7 (71.4%) [██████████████░░░░░░]
+
+============================================================
+STATISTIKE
+============================================================
+
+  Modna revija:
+    Prosek gostiju po iteraciji: 8.3
+    Maksimum: 9 | Minimum: 8
+
+  Foto kutak:
+    Prosek gostiju po iteraciji: 6.0
+    Maksimum: 6 | Minimum: 6
+
+  Koktel bar:
+    Prosek gostiju po iteraciji: 5.4
+    Maksimum: 6 | Minimum: 5
+
+  DJ podijum:
+    Prosek gostiju po iteraciji: 5.3
+    Maksimum: 6 | Minimum: 5
+
+  Ukrasna radionica:
+    Prosek gostiju po iteraciji: 5.0
+    Maksimum: 5 | Minimum: 5
