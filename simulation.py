@@ -22,10 +22,12 @@ class EventSimulation:
         # Mapa naziv -> Activity objekat za brži pristup
         self.activity_map = {a.name: a for a in activities}
 
-        # Dodeli sobe aktivnostima po redosledu
+        # Dodeli sobe aktivnostima po redosledu i napravi mapu aktivnost->soba
+        self.activity_room_map = {}
         for i, activity in enumerate(activities):
             if i < len(rooms):
                 rooms[i].assigned_activity = activity.name
+                self.activity_room_map[activity.name] = rooms[i]
 
     def _reset_iteration(self):
         """Resetuje stanje pre svake iteracije."""
@@ -48,7 +50,17 @@ class EventSimulation:
 
             for pref in guest.preferred_activities:
                 activity = self.activity_map.get(pref)
-                if activity and not activity.is_full:
+                if not activity:
+                    continue
+
+                # Determine effective capacity: min(activity.max_participants, room.capacity) if room assigned
+                room = self.activity_room_map.get(pref)
+                if room is not None:
+                    capacity_limit = min(activity.max_participants, room.capacity)
+                else:
+                    capacity_limit = activity.max_participants
+
+                if activity.guest_count < capacity_limit:
                     activity.add_guest(guest.guest_id)
                     guest.current_activity = pref
                     assigned = True
@@ -56,7 +68,13 @@ class EventSimulation:
 
             if not assigned:
                 for activity in self.activities:
-                    if not activity.is_full:
+                    room = self.activity_room_map.get(activity.name)
+                    if room is not None:
+                        capacity_limit = min(activity.max_participants, room.capacity)
+                    else:
+                        capacity_limit = activity.max_participants
+
+                    if activity.guest_count < capacity_limit:
                         activity.add_guest(guest.guest_id)
                         guest.current_activity = activity.name
                         break
