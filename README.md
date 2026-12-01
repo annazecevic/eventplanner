@@ -1,4 +1,5 @@
-# Virtual Event Planner – Simulation Project (Ocena 6)
+# Virtual Event Planner – Simulation Project 
+
 
 ## Opis problema
 Planiranje događaja (npr. modna revija, baby shower, večernji party) zahteva koordinaciju više elemenata kao što su gosti, aktivnosti, prostorije i vreme.  
